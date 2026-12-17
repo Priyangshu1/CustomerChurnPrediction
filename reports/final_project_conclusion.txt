@@ -1,0 +1,31 @@
+
+CONCLUSION
+
+The Customer Churn Prediction System Using Machine Learning
+was developed to identify customers who are likely to leave
+a telecommunications company.
+
+The project uses a telecom customer dataset containing
+7043 customer records. Data preprocessing was performed
+to handle missing values and prepare the dataset.
+
+Exploratory Data Analysis was used to understand customer
+behaviour and identify patterns related to churn.
+
+Two machine learning algorithms, Logistic Regression
+and Random Forest, were trained and evaluated.
+
+The models were compared using Accuracy, Precision,
+Recall, F1-Score and ROC-AUC.
+
+The system can predict customer churn, estimate churn
+probability and classify customers into different risk
+categories.
+
+This project demonstrates how Machine Learning can help
+businesses understand customer behaviour and develop
+better customer retention strategies.
+
+Future improvements may include using larger datasets,
+testing additional machine learning algorithms and
+integrating real-time customer data.

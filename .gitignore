@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.ipython/
+.jupyter_runtime/
+.matplotlib/
+.streamlit/
+.vscode/
+.ipynb_checkpoints/
+.env
+.venv/
+venv/
+
+# Local agent configuration
+.agents/
